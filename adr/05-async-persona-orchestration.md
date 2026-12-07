@@ -1,4 +1,4 @@
-# ADR 06: Add a validation phase for async persona orchestration (Hermes Agent)
+# ADR 05: Add a validation phase for async persona orchestration (Hermes Agent)
 
 - Status: accepted
 - Date: 2026-12-07

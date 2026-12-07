@@ -9,7 +9,7 @@ The initial layout used a generic docs/ folder for all written artifacts and a f
 
 ## Decision
 
-Restructure the repository. knowledge/ replaces docs/ and holds learning artifacts: landscape, phase notes in knowledge/theory/, the ADR template, and the retrospective. app/ replaces factory/ and holds the factory application: the orchestrator solution from phase 2, app/specs/ for declarative app specs, and app/templates/ for the template catalog. adr/ stays at the repository root per ADR convention; experiments/ stays at the root for raw experiment outputs. ADR numbering shifts accordingly: orchestrator stack becomes 05, spec schema becomes 07, persona adoption becomes 08.
+Restructure the repository. knowledge/ replaces docs/ and holds learning artifacts: landscape, phase notes in knowledge/theory/, the ADR template, and the retrospective. app/ replaces factory/ and holds the factory application: the orchestrator solution from phase 2, app/specs/ for declarative app specs, and app/templates/ for the template catalog. adr/ stays at the repository root per ADR convention; experiments/ stays at the root for raw experiment outputs. ADR numbering shifts accordingly: orchestrator stack becomes 06, spec schema becomes 07, persona adoption becomes 08.
 
 ## Consequences
 

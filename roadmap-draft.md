@@ -82,9 +82,9 @@ app-factory-lab/
 
 - Theory: orchestration patterns: linear pipeline, hierarchical roles, graph. How MetaGPT assigns roles, how LangGraph models the same thing as a graph. Context passing between agents.
 - Build: orchestrator with three roles: planner, coder, reviewer. Artifacts pass as structured messages and files.
-- Stack decision (ADR 05): hand-rolled C#/.NET worker first, so the loop mechanics stay visible. Frameworks like LangGraph hide exactly the parts you are trying to learn. Revisit at the phase gate.
+- Stack decision (ADR 06): hand-rolled C#/.NET worker first, so the loop mechanics stay visible. Frameworks like LangGraph hide exactly the parts you are trying to learn. Revisit at the phase gate.
 - Checkpoint question: where does quality actually improve, and where does the reviewer agent only add latency?
-- Output: app/, adr/05.
+- Output: app/, adr/06.
 
 ### Phase 3: Feedback loop and evals (weeks 5 to 6)
 
@@ -125,7 +125,7 @@ app-factory-lab/
 
 - Vibe Work project: research chats, deep research reports for theory modules, drafting notes.
 - Vibe Code: all build sessions on the local repo, commits, branches, PRs.
-- Mistral API: the agents themselves, through the SDK chosen in ADR 05.
+- Mistral API: the agents themselves, through the SDK chosen in ADR 06.
 - Studio: optional experiment from phase 5 on, to compare hand-rolled agents with managed agents and workflows.
 
 ## Starting reading list
