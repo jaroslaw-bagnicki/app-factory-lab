@@ -38,8 +38,8 @@ app-factory-lab/
 
 ## Public repo rules
 
-- No internal hostnames, IP addresses, ports, tokens, or file paths from the homelab in this repo. Environment-specific configuration stays in the homelab repo or in local env files ignored by git.
-- Before every commit, check specs and generated code against this rule. The test: could a stranger use this information to reach the homelab?
+- No secrets or private environment details in this repository: tokens, hostnames, IP addresses, ports, or internal paths. Environment-specific configuration stays outside the repo, in local env files ignored by git.
+- Before every commit, check specs and generated code against this rule. The test: could a stranger use this information to reach a private system?
 
 ## Vibe integration
 

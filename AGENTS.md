@@ -15,7 +15,7 @@ App Factory Lab: a learning project that builds an app factory driven by AI agen
 
 ## Rules
 
-- Nothing destined for this public repository may contain homelab hostnames, IP addresses, ports, tokens, or internal paths. This applies to code, specs, configs, docs, notes, and commit messages.
+- Nothing destined for this public repository may contain secrets or private environment details: tokens, hostnames, IP addresses, ports, or internal paths. This applies to code, specs, configs, docs, notes, and commit messages.
 - No silent design decisions: for a stack or design change, write an ADR (adr/NN-slug.md) using knowledge/adr-template.md, and update adr/README.md.
 - Failure is data: when generated output breaks, record why in the relevant experiment folder or phase note.
 - Conventional commit messages; commits and pushes are made by the repository owner.
