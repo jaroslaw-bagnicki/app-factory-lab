@@ -1,7 +1,7 @@
 # App Factory Lab
 
 Learning project: understand app factories with AI agents by building one.
-The plan and its source of truth is [roadmap.md](roadmap.md).
+The plan is the living draft [roadmap-draft.md](roadmap-draft.md).
 
 ## Ground rules
 
@@ -16,32 +16,33 @@ The plan and its source of truth is [roadmap.md](roadmap.md).
 ```
 app-factory-lab/
   README.md
-  roadmap.md          # learning plan, source of truth
-  docs/
+  AGENTS.md           # rules for AI coding agents
+  roadmap-draft.md    # learning plan, draft
+  knowledge/
     landscape.md      # phase 1: ecosystem map
     theory/           # phase notes
     adr-template.md
-    retrospective.md  # phase 6
-  adr/                # architecture decision records
+    retrospective.md  # phase 7
+  adr/                # ADRs; decision log in adr/README.md
   experiments/        # one folder per experiment, with its own README
-  factory/            # the orchestrator (phase 2+)
-  specs/              # declarative app specs (phase 4)
-  templates/          # app templates (phase 4)
+  app/                # the factory application (ADR 04)
+    specs/            # declarative app specs (phase 4)
+    templates/        # app templates (phase 4)
 ```
 
 ## Docs conventions
 
-- Phase notes: docs/theory/phase-N-topic.md
-- Decisions: adr/NNNN-slug.md (template: docs/adr-template.md)
+- Phase notes: knowledge/theory/phase-N-topic.md
+- Decisions: adr/NN-slug.md (template: knowledge/adr-template.md)
 - Experiments: experiments/NN-slug/ with a README and raw outputs
 
 ## Public repo rules
 
-- No internal hostnames, IP addresses, ports, tokens, or file paths from the homelab in this repo. Environment-specific configuration stays in the homelab repo or in local env files ignored by git.
-- Before every commit, check specs and generated code against this rule. The test: could a stranger use this information to reach the homelab?
+- No secrets or private environment details in this repository: tokens, hostnames, IP addresses, ports, or internal paths. Environment-specific configuration stays outside the repo, in local env files ignored by git.
+- Before every commit, check specs and generated code against this rule. The test: could a stranger use this information to reach a private system?
 
 ## Vibe integration
 
 - Build sessions: Vibe Code on this local repo.
 - Research and drafting: the Vibe Work project; conclusions land as commits here.
-- roadmap.md is mirrored in the App Factory Lab roadmap canvas. On conflict, the git version wins.
+- The plan file is roadmap-draft.md. Git is the only version; the roadmap canvas is a frozen snapshot and is not updated anymore.
